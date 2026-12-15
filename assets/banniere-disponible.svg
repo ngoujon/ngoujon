@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="160" viewBox="0 0 860 160" role="img" aria-label="Disponible : freelance ou CDI, full remote ou hybride, basé à Lyon, ouvert à la mobilité. Contact : LinkedIn ou nicolas.goujon18@gmail.com">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .card { fill: #dafbe1; stroke: #1a7f37; }
+    .title { font-size: 24px; font-weight: 700; fill: #1a7f37; }
+    .body { font-size: 15px; fill: #1f2328; }
+    .strong { font-weight: 600; }
+    .dot { fill: #1a7f37; }
+    .halo { fill: #1a7f37; opacity: .25; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #12261e; stroke: #238636; }
+      .title { fill: #3fb950; }
+      .body { fill: #e6edf3; }
+      .dot { fill: #3fb950; }
+      .halo { fill: #3fb950; }
+    }
+  </style>
+  <rect class="card" x="1" y="1" width="858" height="158" rx="12" stroke-width="1.5" />
+  <circle class="halo" cx="38" cy="38" r="12">
+    <animate attributeName="r" values="7;13;7" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values=".45;0;.45" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle class="dot" cx="38" cy="38" r="7" />
+  <text class="title" x="58" y="46">Disponible</text>
+  <text class="body" x="30" y="78">À la recherche d'une mission ou d'un poste,<tspan class="strong">freelance ou CDI</tspan> · <tspan class="strong">Full remote ou hybride</tspan></text>
+  <text class="body" x="30" y="106">Basé à <tspan class="strong">Lyon</tspan> · <tspan class="strong">Ouvert à la mobilité</tspan></text>
+  <text class="body" x="30" y="134">Parlons-en sur <tspan class="strong">LinkedIn</tspan> ou à <tspan class="strong">nicolas.goujon18@gmail.com</tspan></text>
+</svg>
